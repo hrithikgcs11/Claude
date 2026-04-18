@@ -1,0 +1,225 @@
+{
+  "type": "kickoff",
+  "theme": "navy",
+  "meta": {
+    "title": "Operational Excellence Program",
+    "subtitle": "Kick-off",
+    "client": "Meridian Logistics",
+    "author": "Strategy & Operations Consulting",
+    "date": "April 2026",
+    "closing_message": "Let's get started",
+    "contact": "team@consulting.example"
+  },
+  "agenda": [
+    "Context & objectives",
+    "Scope & deliverables",
+    "Our approach",
+    "Team & governance",
+    "Timeline & milestones",
+    "Ways of working",
+    "Next steps"
+  ],
+  "context": {
+    "title": "Why now",
+    "key_message": "Rising fulfillment costs and declining service levels require a step-change in operations.",
+    "bullets": [
+      "Fulfillment cost-per-order up 14% YoY despite flat volumes",
+      "On-time delivery has dropped from 96% to 91% in 12 months",
+      "Three new DCs coming online in H2 \u2014 process standardization is critical",
+      "Board has committed to a 20% operating-cost reduction by FY27"
+    ]
+  },
+  "objective": {
+    "title": "Engagement objective",
+    "key_message": "Design and launch an operational excellence program that delivers 20% cost reduction while restoring service levels to 96%+.",
+    "bullets": [
+      "Diagnose root causes of cost and service degradation across the network",
+      "Redesign core fulfillment, inbound, and last-mile processes",
+      "Build a performance management system and capability plan",
+      "Mobilize a 6-month transformation with measurable weekly value"
+    ],
+    "success_metrics": [
+      {"label": "Cost reduction", "value": "20%", "sub": "vs. FY25 baseline"},
+      {"label": "On-time delivery", "value": "96%+", "sub": "sustained"},
+      {"label": "Payback", "value": "< 9 mo", "sub": "cumulative"}
+    ]
+  },
+  "scope": {
+    "title": "In-scope vs. out-of-scope",
+    "key_message": "Focus is on network-wide operations; commercial and IT roadmap addressed only where they unlock operational value.",
+    "in_scope": [
+      "Inbound, fulfillment, and last-mile processes across all 11 DCs",
+      "Labor planning, productivity, and performance management",
+      "S&OP and demand-supply balancing",
+      "Enabling analytics and operational KPIs"
+    ],
+    "out_of_scope": [
+      "Commercial pricing strategy",
+      "WMS/TMS selection and replatforming",
+      "HR policies beyond operational capability",
+      "Real-estate portfolio decisions"
+    ],
+    "deliverables": [
+      "Diagnostic report with sized opportunity by lever",
+      "Target operating model and process blueprints",
+      "90-day mobilization plan with owner-level targets",
+      "Performance management pack and weekly ops review cadence"
+    ]
+  },
+  "background": {
+    "title": "What we know today",
+    "key_message": "Data and interviews point to labor planning, SKU velocity mismatch, and carrier mix as the biggest drivers.",
+    "bullets": [
+      "Direct labor represents 62% of variable fulfillment cost",
+      "Slow-moving SKUs occupy 34% of forward-pick locations",
+      "Carrier mix is 78% single-carrier \u2014 below industry benchmark of 55-65%",
+      "No standardized daily performance review across DCs"
+    ],
+    "facts_table": {
+      "title": "Baseline operating metrics",
+      "headers": ["Metric", "Current", "Industry benchmark", "Target"],
+      "rows": [
+        ["Cost per order", "$8.40", "$6.50", "$6.70"],
+        ["On-time delivery", "91%", "95-97%", "96%+"],
+        ["Units per labor hour", "118", "145", "150"],
+        ["Inventory accuracy", "97.2%", "99.5%", "99.5%"]
+      ]
+    }
+  },
+  "approach": {
+    "title": "A four-phase approach",
+    "key_message": "Sequential phases with clear decision gates and value delivered from Phase 2 onward.",
+    "phases": [
+      {"title": "1. Diagnose", "sub": "Weeks 1-3"},
+      {"title": "2. Design", "sub": "Weeks 4-8"},
+      {"title": "3. Pilot", "sub": "Weeks 9-16"},
+      {"title": "4. Scale", "sub": "Weeks 17-26"}
+    ],
+    "workstreams": [
+      {
+        "title": "Workstream 1 \u2014 Fulfillment productivity",
+        "eyebrow": "Workstream",
+        "key_message": "Target 20% UPH uplift through labor planning, slotting, and performance management.",
+        "bullets": [
+          "Redesign labor planning model and standard work",
+          "Re-slot forward-pick based on velocity & affinity",
+          "Deploy daily huddle and DMS (Daily Management System)",
+          "Build supervisor coaching cadence"
+        ]
+      },
+      {
+        "title": "Workstream 2 \u2014 Network & carrier optimization",
+        "eyebrow": "Workstream",
+        "key_message": "Rebalance carrier mix and lane assignments to reduce last-mile cost by 10-12%.",
+        "bullets": [
+          "Segment orders by service and cost-to-serve",
+          "Renegotiate top-3 lane contracts with dual-sourcing",
+          "Redesign DC-to-zone assignments",
+          "Install cost-per-order tracker by lane"
+        ]
+      }
+    ]
+  },
+  "timeline": {
+    "title": "26-week roadmap",
+    "milestones": [
+      {"date": "Wk 3", "title": "Diagnostic read-out", "detail": "Sized opportunity, prioritized levers"},
+      {"date": "Wk 8", "title": "Design sign-off", "detail": "Operating model & blueprints"},
+      {"date": "Wk 12", "title": "Pilot go-live", "detail": "2 DCs, 4 lanes"},
+      {"date": "Wk 20", "title": "Scale decision", "detail": "Rollout plan approved"},
+      {"date": "Wk 26", "title": "Program exit", "detail": "Run-rate $X M achieved"}
+    ],
+    "gantt": {
+      "title": "Workplan by phase",
+      "weeks": 26,
+      "key_message": "Value delivery starts in pilot phase; scale runs in parallel with design completion.",
+      "phases": [
+        {"name": "Diagnose", "owner": "Joint team", "start_week": 1, "duration_weeks": 3},
+        {"name": "Design", "owner": "Workstream leads", "start_week": 4, "duration_weeks": 5},
+        {"name": "Pilot (2 DCs)", "owner": "Ops + Consulting", "start_week": 9, "duration_weeks": 8, "milestone": "Go-live Wk12"},
+        {"name": "Scale (9 DCs)", "owner": "Ops leadership", "start_week": 17, "duration_weeks": 10},
+        {"name": "Sustain & PMO", "owner": "Transformation Office", "start_week": 4, "duration_weeks": 23}
+      ]
+    }
+  },
+  "team": {
+    "title": "Core team",
+    "members": [
+      ["Elena Marsh", "Partner / Program sponsor", "End-to-end accountability, steering committee"],
+      ["Jordan Pike", "Engagement Manager", "Day-to-day delivery, client interface"],
+      ["Priya Rao", "Ops expert", "Fulfillment productivity workstream lead"],
+      ["Tomás García", "Network expert", "Network & carrier workstream lead"],
+      ["Sam Okafor", "Analyst", "Analytics, modeling, benchmark"],
+      ["Client CoE (x3)", "Client team", "Subject-matter input and change leadership"]
+    ],
+    "raci": {
+      "title": "RACI for key decisions",
+      "activities": [
+        "Diagnostic scope & hypotheses",
+        "Target operating model",
+        "Pilot go/no-go",
+        "Scale rollout plan",
+        "Weekly operating reviews"
+      ],
+      "roles": ["Sponsor", "EM", "Ops VP", "DC GMs", "PMO"],
+      "assignments": [
+        ["A", "R", "C", "I", "I"],
+        ["A", "R", "C", "C", "I"],
+        ["A", "C", "R", "C", "I"],
+        ["A", "C", "R", "C", "R"],
+        ["I", "R", "A", "R", "R"]
+      ]
+    },
+    "governance": {
+      "title": "Governance cadence",
+      "key_message": "Lightweight but disciplined cadence with clear escalation paths.",
+      "bullets": [
+        "Weekly steering committee (60 min) \u2014 Sponsor + EM + Ops VP",
+        "Twice-weekly workstream reviews \u2014 Workstream leads",
+        "Daily ops war-room during pilot \u2014 15 min stand-up",
+        "Monthly executive read-out \u2014 CEO, CFO, Ops VP"
+      ]
+    }
+  },
+  "outcomes": {
+    "title": "What success looks like",
+    "key_message": "By end of program, Meridian will operate at benchmark cost and service with institutionalized continuous improvement.",
+    "bullets": [
+      "$42-48M annualized run-rate savings",
+      "On-time delivery restored to 96%+ and sustained",
+      "Standard work and DMS live across all 11 DCs",
+      "Internal capability to run continuous improvement without external support"
+    ],
+    "kpis": [
+      {"label": "Run-rate savings", "value": "$45M", "sub": "annualized"},
+      {"label": "Service level", "value": "96.5%", "sub": "OTD"},
+      {"label": "UPH", "value": "150+", "sub": "vs. 118 today"},
+      {"label": "Payback", "value": "8 mo", "sub": "cumulative"}
+    ],
+    "commentary": [
+      "Savings profile: 25% in Pilot, 50% in Scale, 25% in Sustain",
+      "Service uplift from Week 12 onward as DMS becomes operational",
+      "Capability build-out with internal CoE in place by Week 20"
+    ]
+  },
+  "risks": {
+    "title": "Risks & mitigations",
+    "headers": ["Risk", "Likelihood", "Impact", "Mitigation"],
+    "rows": [
+      ["Peak season disruption during pilot", "Med", "High", "Pilot scope limited to non-peak DCs; fall-back plan defined"],
+      ["Data availability for diagnostic", "High", "Med", "Data-room cadence set Week 1; placeholder proxies pre-approved"],
+      ["Change resistance from DC supervisors", "Med", "High", "Supervisor coaching track + early wins storytelling"],
+      ["Carrier renegotiation takes >4 weeks", "Med", "Med", "Parallel-path dual-sourcing RFP from Week 4"]
+    ]
+  },
+  "next_steps": {
+    "title": "Next two weeks",
+    "key_message": "Critical to confirm data access and steering committee cadence this week.",
+    "bullets": [
+      "Confirm steering committee members & first meeting date (by EOW)",
+      "Open data room and provide 12 months of operational data",
+      "Schedule DC site visits for Weeks 1-2 (3 DCs prioritized)",
+      "Align on internal communications plan and program name"
+    ]
+  }
+}

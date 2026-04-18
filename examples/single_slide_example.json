@@ -1,0 +1,66 @@
+{
+  "type": "custom",
+  "meta": {
+    "title": "Operating Model Redesign",
+    "subtitle": "Diagnostic read-out",
+    "client": "Northwind Manufacturing",
+    "author": "Strategy & Ops",
+    "date": "April 2026",
+    "theme": "navy"
+  },
+  "slides": [
+    {"kind": "cover"},
+    {"kind": "agenda", "items": ["Situation", "Findings", "Opportunities", "Recommendations", "Next steps"]},
+    {
+      "kind": "content",
+      "title": "Situation",
+      "eyebrow": "Context",
+      "key_message": "Cost pressure and leadership transition create a window for operating-model redesign.",
+      "bullets": [
+        "EBITDA margin down 220 bps over 2 years",
+        "New CEO committed to 15% overhead reduction",
+        "Current operating model unchanged since 2018 acquisition wave"
+      ]
+    },
+    {
+      "kind": "matrix_2x2",
+      "title": "Opportunity prioritization",
+      "x_axis": "Impact \u2192",
+      "y_axis": "Feasibility \u2191",
+      "quadrants": [
+        {"title": "Do now", "items": ["Shared services for finance", "Procurement consolidation"]},
+        {"title": "Priority but hard", "items": ["Plant network redesign", "IT platform rationalization"]},
+        {"title": "Quick wins", "items": ["Travel policy refresh", "Contractor rate cards"]},
+        {"title": "Deprioritize", "items": ["HQ relocation", "Full ERP replacement"]}
+      ]
+    },
+    {
+      "kind": "process_flow",
+      "title": "Proposed 5-phase execution",
+      "key_message": "Value is delivered starting Phase 2 through shared services and procurement.",
+      "steps": [
+        {"title": "Mobilize", "sub": "Wk 1-2"},
+        {"title": "Design", "sub": "Wk 3-6"},
+        {"title": "Build", "sub": "Wk 7-12"},
+        {"title": "Transition", "sub": "Wk 13-18"},
+        {"title": "Stabilize", "sub": "Wk 19-24"}
+      ]
+    },
+    {
+      "kind": "kpi",
+      "title": "Value at stake",
+      "kpis": [
+        {"label": "Overhead reduction", "value": "15%", "sub": "run-rate"},
+        {"label": "Absolute savings", "value": "$120M", "sub": "annualized"},
+        {"label": "Payback", "value": "< 14 mo", "sub": "blended"},
+        {"label": "NPV (5yr)", "value": "$380M", "sub": "risk-adjusted"}
+      ],
+      "commentary": [
+        "60% of savings from shared services and procurement",
+        "Plant network redesign drives upside beyond committed range",
+        "Assumes 12-month transition with 15% one-time cost"
+      ]
+    },
+    {"kind": "closing", "message": "Questions?"}
+  ]
+}

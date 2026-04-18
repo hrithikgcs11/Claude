@@ -1,0 +1,205 @@
+{
+  "type": "proposal",
+  "theme": "consulting",
+  "meta": {
+    "title": "Growth Strategy & Go-to-Market Refresh",
+    "subtitle": "Engagement proposal",
+    "client": "Aurora Health",
+    "author": "Strategy Consulting Practice",
+    "date": "April 2026",
+    "closing_message": "We look forward to partnering with you",
+    "contact": "proposals@consulting.example"
+  },
+  "agenda": [
+    "Our understanding",
+    "Objective & value at stake",
+    "Scope & approach",
+    "Team & credentials",
+    "Timeline & commercials",
+    "Expected outcomes",
+    "Next steps"
+  ],
+  "situation": {
+    "title": "Aurora is at an inflection point",
+    "key_message": "Strong clinical reputation and loyal payer base, but market share is slipping in two high-growth segments.",
+    "bullets": [
+      "Revenue growth of 4% trails market CAGR of 8%",
+      "Ambulatory and virtual-care entrants capturing incremental volume",
+      "Brand strength remains top-quartile in NPS and outcomes",
+      "Balance sheet allows for targeted M&A and network expansion"
+    ],
+    "swot": {
+      "title": "Strategic context (SWOT)",
+      "strengths": [
+        "Top-quartile clinical outcomes",
+        "Strong brand and community trust",
+        "Payer contracts with favorable terms"
+      ],
+      "weaknesses": [
+        "Fragmented ambulatory footprint",
+        "Legacy scheduling & intake experience",
+        "Limited digital channel maturity"
+      ],
+      "opportunities": [
+        "Virtual-care and hybrid primary care",
+        "Vertical integration with post-acute",
+        "Value-based care contracts in two states"
+      ],
+      "threats": [
+        "Two national entrants in core market",
+        "Payer consolidation reducing leverage",
+        "Clinician labor market pressure"
+      ]
+    }
+  },
+  "objective": {
+    "title": "Engagement objective",
+    "key_message": "Define a 3-year growth strategy that restores share in ambulatory and virtual, and unlocks $180-220M incremental revenue.",
+    "bullets": [
+      "Assess market, competitive, and portfolio dynamics",
+      "Define growth theses and target segments",
+      "Design GTM model (clinics, virtual, partnerships)",
+      "Build a 3-year execution roadmap with clear economics"
+    ],
+    "value_title": "Value at stake",
+    "value_kpis": [
+      {"label": "Incremental revenue", "value": "$180-220M", "sub": "3-year"},
+      {"label": "Share recovery", "value": "+3-4 pts", "sub": "ambulatory"},
+      {"label": "Payback", "value": "< 18 mo", "sub": "portfolio avg."}
+    ],
+    "commentary": [
+      "Upper end achieved through 2 strategic partnerships already under consideration",
+      "Share recovery concentrated in two MSAs with highest unmet demand"
+    ]
+  },
+  "scope": {
+    "title": "Scope of work",
+    "key_message": "Focus on growth strategy, GTM, and execution plan; operational redesign handled separately.",
+    "in_scope": [
+      "Market, competitor, and customer analysis",
+      "Growth thesis and portfolio prioritization",
+      "GTM design (channels, partnerships, M&A)",
+      "Financial model & 3-year execution plan"
+    ],
+    "out_of_scope": [
+      "Clinical operations redesign",
+      "EMR / digital platform selection",
+      "Union and HR strategy",
+      "Capital allocation beyond growth initiatives"
+    ],
+    "deliverables": [
+      "Market & competitive baseline",
+      "Growth strategy document (board-ready)",
+      "GTM model and 100-day mobilization plan",
+      "3-year financial model and KPI scorecard"
+    ]
+  },
+  "approach": {
+    "title": "Our approach",
+    "key_message": "Four phases over 14 weeks, with two board touchpoints and one pilot decision gate.",
+    "phases": [
+      {"title": "1. Discover", "sub": "Weeks 1-3"},
+      {"title": "2. Hypothesize", "sub": "Weeks 4-6"},
+      {"title": "3. Design", "sub": "Weeks 7-10"},
+      {"title": "4. Mobilize", "sub": "Weeks 11-14"}
+    ],
+    "principles_title": "Guiding principles",
+    "principles": [
+      "Hypothesis-led \u2014 test early, iterate weekly",
+      "Data-backed \u2014 every thesis quantified",
+      "Board-ready outputs from Week 6 onward",
+      "Client capability build-up throughout"
+    ],
+    "matrix": {
+      "title": "Initiative prioritization (illustrative)",
+      "x_axis": "Value \u2192",
+      "y_axis": "Feasibility \u2191",
+      "quadrants": [
+        {"title": "Do now (high feasibility, high value)", "items": ["Virtual-care expansion", "Partnership with regional PCP network"]},
+        {"title": "Priority but hard (low feasibility, high value)", "items": ["Value-based care pilot", "Post-acute integration"]},
+        {"title": "Quick wins (high feasibility, low value)", "items": ["Referral-flow tune-up", "Schedule density in key clinics"]},
+        {"title": "Deprioritize (low feasibility, low value)", "items": ["Retail clinic buildout", "National telehealth brand"]}
+      ]
+    }
+  },
+  "team": {
+    "title": "Proposed team",
+    "members": [
+      ["Dr. Lauren Khoury", "Senior Partner", "Healthcare strategy lead, 20 yrs"],
+      ["Marcus Ahn", "Partner", "GTM & commercial excellence"],
+      ["Nina Patel", "Engagement Manager", "Day-to-day delivery"],
+      ["Javier Cortes", "Senior Associate", "Financial modeling"],
+      ["Amara Chen", "Associate", "Market & competitive analysis"]
+    ],
+    "credentials": [
+      {
+        "title": "Relevant credentials",
+        "eyebrow": "Experience",
+        "key_message": "Delivered 6 similar growth strategy engagements in the past 24 months.",
+        "bullets": [
+          "Regional health system, Midwest \u2014 $250M growth plan, 19% share uplift",
+          "Academic medical center, East Coast \u2014 Ambulatory GTM refresh",
+          "IDN, West \u2014 Virtual-care build with 35% YoY growth",
+          "Post-acute provider \u2014 M&A integration & GTM"
+        ]
+      }
+    ]
+  },
+  "timeline": {
+    "title": "Timeline",
+    "milestones": [
+      {"date": "Wk 3", "title": "Baseline read-out", "detail": "Market, competitor, portfolio"},
+      {"date": "Wk 6", "title": "Thesis review", "detail": "Board touchpoint #1"},
+      {"date": "Wk 10", "title": "Strategy sign-off", "detail": "Board touchpoint #2"},
+      {"date": "Wk 14", "title": "Mobilization", "detail": "100-day plan live"}
+    ],
+    "gantt": {
+      "title": "14-week workplan",
+      "weeks": 14,
+      "phases": [
+        {"name": "Discover", "owner": "Joint team", "start_week": 1, "duration_weeks": 3},
+        {"name": "Hypothesize", "owner": "Consulting", "start_week": 4, "duration_weeks": 3, "milestone": "Board #1"},
+        {"name": "Design", "owner": "Joint team", "start_week": 7, "duration_weeks": 4, "milestone": "Board #2"},
+        {"name": "Mobilize", "owner": "Client PMO", "start_week": 11, "duration_weeks": 4}
+      ]
+    }
+  },
+  "commercials": {
+    "title": "Commercials",
+    "headers": ["Phase", "Duration", "Effort (FTE-weeks)", "Investment"],
+    "rows": [
+      ["Discover", "3 weeks", "12", "Included"],
+      ["Hypothesize", "3 weeks", "10", "Included"],
+      ["Design", "4 weeks", "18", "Included"],
+      ["Mobilize", "4 weeks", "8", "Included"],
+      ["Total", "14 weeks", "48", "$ 1.15M + expenses"]
+    ],
+    "key_message": "Fixed-fee engagement; 15% of fees tied to board approval of growth plan."
+  },
+  "outcomes": {
+    "title": "Expected outcomes",
+    "key_message": "A board-approved growth plan, mobilized against clear KPIs, with internal capability to sustain.",
+    "bullets": [
+      "Board-approved 3-year growth strategy",
+      "100-day mobilization underway at end of engagement",
+      "Internal growth PMO stood up and trained",
+      "KPI scorecard live in exec reporting"
+    ],
+    "kpis": [
+      {"label": "Revenue lift", "value": "$180-220M", "sub": "3-year"},
+      {"label": "Share recovery", "value": "+3-4 pts", "sub": "ambulatory"},
+      {"label": "Payback", "value": "< 18 mo", "sub": "avg."},
+      {"label": "Initiatives launched", "value": "8-10", "sub": "in first 100 days"}
+    ]
+  },
+  "next_steps": {
+    "title": "Next steps",
+    "key_message": "Happy to start within 2 weeks of written go-ahead.",
+    "bullets": [
+      "Confirm engagement start date and kick-off logistics",
+      "Align on data access and stakeholder interview list",
+      "Finalize steering committee and cadence",
+      "Sign statement of work"
+    ]
+  }
+}

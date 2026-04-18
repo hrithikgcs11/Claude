@@ -1,0 +1,107 @@
+{
+  "type": "status",
+  "theme": "emerald",
+  "meta": {
+    "title": "Operational Excellence Program",
+    "subtitle": "Weekly status \u2014 Week 8",
+    "client": "Meridian Logistics",
+    "author": "Program PMO",
+    "date": "Week of 14 April 2026",
+    "closing_message": "Questions & discussion"
+  },
+  "exec_summary": {
+    "title": "Executive summary",
+    "eyebrow": "Week 8 \u2014 on track overall",
+    "key_message": "Design sign-off achieved on schedule; pilot readiness at 85% with two risks to watch.",
+    "bullets": [
+      "Design phase complete, signed off by Ops VP on Thursday",
+      "Pilot kit ready for DCs Atlanta & Phoenix \u2014 go-live Monday",
+      "Two carrier renegotiations closed, third slipping by 2 weeks",
+      "Labor model showing +12% UPH uplift in simulation \u2014 ahead of plan"
+    ]
+  },
+  "rag": {
+    "title": "RAG status by workstream",
+    "headers": ["Workstream", "Status", "Commentary"],
+    "rows": [
+      ["Fulfillment productivity", "Green", "Design signed off; pilot materials ready"],
+      ["Network & carrier", "Amber", "3rd carrier renegotiation slipping by 2 weeks"],
+      ["Analytics & reporting", "Green", "KPI dashboard v1 live for pilot DCs"],
+      ["Capability & change", "Amber", "Supervisor coaching needs 2 more trainers"],
+      ["PMO & governance", "Green", "Steering committee cadence running well"]
+    ]
+  },
+  "kpis": {
+    "title": "Program KPIs \u2014 live view",
+    "items": [
+      {"label": "Savings identified", "value": "$48M", "sub": "vs. $42-45M target"},
+      {"label": "Design milestones", "value": "12 / 12", "sub": "100% complete"},
+      {"label": "Pilot readiness", "value": "85%", "sub": "vs. 90% target"},
+      {"label": "Risk items", "value": "2", "sub": "amber, 0 red"}
+    ],
+    "commentary": [
+      "Savings upside from unplanned carrier consolidation identified this week",
+      "Pilot readiness gap closing by Friday with supervisor training completion",
+      "No critical risks, but carrier slip needs mitigation by Week 10"
+    ]
+  },
+  "progress": {
+    "title": "Progress this week",
+    "key_message": "Execution heavy week with design sign-off, pilot kit launch, and first KPI dashboard live.",
+    "done_title": "Completed",
+    "done": [
+      "Design sign-off with Ops VP and 4 DC GMs",
+      "Pilot kit finalized for Atlanta & Phoenix",
+      "KPI dashboard v1 deployed to pilot DCs",
+      "Two carrier renegotiations closed with 8% and 11% rate reductions",
+      "Supervisor training completed for 12 of 14 leaders"
+    ],
+    "next_title": "Next week",
+    "next": [
+      "Pilot go-live Monday in both DCs",
+      "Daily war-room cadence begins Tuesday",
+      "Third carrier renegotiation \u2014 escalation to procurement VP",
+      "Complete remaining supervisor training (2 sessions)",
+      "Weekly pilot read-out prepared for Thursday steering committee"
+    ]
+  },
+  "timeline": {
+    "title": "Milestones \u2014 next 8 weeks",
+    "milestones": [
+      {"date": "Wk 8", "title": "Design sign-off", "detail": "\u2705 Complete"},
+      {"date": "Wk 9", "title": "Pilot go-live", "detail": "Atlanta + Phoenix"},
+      {"date": "Wk 12", "title": "Mid-pilot review", "detail": "Steering committee"},
+      {"date": "Wk 16", "title": "Scale decision", "detail": "Go / no-go for 9 DCs"}
+    ]
+  },
+  "risks": {
+    "title": "Risks, issues & decisions needed",
+    "headers": ["Item", "Type", "Owner", "Action / decision"],
+    "rows": [
+      ["Carrier #3 renegotiation slipping 2 weeks", "Risk", "Procurement VP", "Escalate; dual-source contingency prepared"],
+      ["2 DCs pushing back on DMS standardization", "Issue", "Ops VP", "Decision needed: enforce vs. tailor"],
+      ["Labor model assumes 5% attrition, actual running 8%", "Risk", "HR BP", "Refresh model with updated attrition by Wk 10"],
+      ["Data latency in pilot dashboard (24hr)", "Issue", "Analytics lead", "Targeting near-real-time by Wk 11"]
+    ]
+  },
+  "decisions": {
+    "title": "Decisions needed today",
+    "key_message": "Two decisions required from steering committee to stay on plan.",
+    "bullets": [
+      "DMS standardization \u2014 enforce global standard vs. allow 10% local tailoring",
+      "Carrier #3 \u2014 approve dual-sourcing fallback if renegotiation fails by Week 10",
+      "Supervisor training \u2014 approve budget for 2 additional external trainers"
+    ]
+  },
+  "next_steps": {
+    "title": "Plan for Week 9",
+    "key_message": "Pilot execution is the focus; cadence and issue triage are critical.",
+    "bullets": [
+      "Monday: pilot go-live in 2 DCs",
+      "Tuesday: daily war-room stand-ups begin (15 min)",
+      "Wednesday: mid-week KPI snapshot shared",
+      "Thursday: steering committee with pilot Day-3 read-out",
+      "Friday: weekly retrospective + Week 10 look-ahead"
+    ]
+  }
+}
